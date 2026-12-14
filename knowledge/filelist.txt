@@ -13,3 +13,4 @@ scripts/aerohubtemplate.txt
 moreknowledge/voxlis.txt
 moreknowledge/remium.txt
 moreknowledge/howto/howtoexploit.txt
+moreknowledge/school.txt

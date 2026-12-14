@@ -14,3 +14,6 @@ moreknowledge/voxlis.txt
 moreknowledge/remium.txt
 moreknowledge/howto/howtoexploit.txt
 moreknowledge/school.txt
+moreknowledge/church1.txt
+moreknowledge/church2.txt
+moreknowledge/church3.txt
